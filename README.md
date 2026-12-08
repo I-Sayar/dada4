@@ -1,10 +1,10 @@
 # DADA4: A cloud security agent
 
-**Deployed app:** your app's main address here, without `/cloud`
+**Deployed app:** [your app's main address here, without `/cloud`](https://ipek-sayar-dada4.onrender.com/)
 
-**Where it is hosted:** the name of your host
+**Where it is hosted:** render
 
-**Model:** the model you used for the experiment
+**Model:** gemini
 
 My cases are in `DADA4_02_Memory_and_Deployment.ipynb`, and my results are in `DADA4_03_Evaluation.ipynb`.
 
